@@ -38,8 +38,7 @@ The lists are maintained according to my own moderation choices and may change o
 
 This repository is mirrored across multiple platforms. You can find up-to-date copies at any of the following locations:  
 
-* **GitLab:** [https://gitlab.com/Fediverse-Express/Fediverse](https://gitlab.com/Fediverse-Express/Fediverse)  
-* **GitFlic:** [https://gitflic.ru/project/fediverse-express/fediverse](https://gitflic.ru/project/fediverse-express/fediverse)  
+* **GitLab:** [https://gitlab.com/Fediverse-Express/Fediverse](https://gitlab.com/Fediverse-Express/Fediverse)    
 
 ## License  
 
