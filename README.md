@@ -28,6 +28,12 @@ My broader **personal** account blocklist.
 
 This list contains accounts I, personally, have chosen to block or filter for a variety of unwanted content and activity, including personal attacks, trolling, and other content I do not wish to encounter.  
 
+### `m_a_d__block_list.csv`  
+
+**M.A.D. (Mutually Assured Destruction)** — A permanent list of individuals who have explicitly requested to be added to my blocklist.  
+
+This list ensures that if I ever migrate to another Fediverse instance, these accounts are imported and blocked first so that zero communication is exchanged between us. Because inclusion on this list is self-imposed by request, **there is no appeal process and entries will not be removed**.
+
 ## Usage  
 
 These files are provided in CSV format for use with software and moderation tools that support account or domain blocklists.  
